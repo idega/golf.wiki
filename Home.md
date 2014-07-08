@@ -1,2 +1,2 @@
 Welcome to the golf wiki!
-[restful](http://github.com/idega/golf/wiki/Home/_edit)
+[restful](https://github.com/idega/golf/wiki/Restful-JSON-webservice-to-update-member)
