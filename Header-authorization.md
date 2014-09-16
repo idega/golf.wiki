@@ -1,3 +1,3 @@
 # Authorization
 
-To get code login as club admin and go to settings to change authorization code.
+To get code login as club admin and go to settings page (i.e. http://www.golf.is/pages/sidanmin/profile/) to get authorization code. Authorization code is one way encrypted (our software does not save plain code in a database), so don't lose it. Otherwise you'll have to re-generate it in the settings.
