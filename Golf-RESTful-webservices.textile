@@ -29,3 +29,6 @@
 | Query | clubID |
 | Query | personalID |
 | Query | count |
+|/3. 8 |/3. GET |/3. http://www.golf.is/rest/tournamentList |/3. Method for retrieving info about all tournaments | Query | fromDate |/3. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getTournamentList.sh |/3. |
+| Query | toDate |
+| Query | clubID |
