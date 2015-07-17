@@ -36,3 +36,4 @@
 | 10 | GET | http://www.golf.is/rest/areas | Method for retrieving info about areas | | | "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getAreas.sh | |
 | 11 | GET | http://www.golf.is/rest/areas | Method for retrieving info about specified area by id | Path | area | | |
 | 12 | GET | http://www.golf.is/rest/clubs | Method for retrieving info about registered clubs | | | "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getClubs.sh | |
+| 13 | GET | http://www.golf.is/rest/clubs | Method for retrieving info about specified club by abbreviation | Path | abbreviation | "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getClubsByAbbreviation.sh | |
