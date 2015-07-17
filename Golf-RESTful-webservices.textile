@@ -24,3 +24,8 @@
 | Query | date |
 | Query | clubID |
 | Query | personalID |
+|/5. 7 |/5. GET |/5. http://www.golf.is/rest/teeTimes |/5. Method for retrieving info about all tee times for given date | Query | courseID |/5. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getTeeTimes.sh |/5. |
+| Query | date |
+| Query | clubID |
+| Query | personalID |
+| Query | count |
