@@ -41,3 +41,8 @@
 | Query | count |
 | Query | locale |
 | Query | useCDATA |
+|/5. 15 |/5. GET |/5. http://www.golf.is/rest/clubNews |/5. Method for retrieving articles/news about club | Path | club |/5. |/5. |
+| Path | category |
+| Query | count |
+| Query | locale |
+| Query | useCDATA |
