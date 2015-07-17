@@ -5,3 +5,5 @@
 | Query | middleName |
 | Query | lastName |
 | 2 | GET | http://www.golf.is/rest/leaderboard | Get leaderboard of tournament | Query | tournamentID | "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getLeaderboard.sh | |
+|/2. 3 |/2. GET |/2. http://www.golf.is/rest/teeTimeBooking |/2. Method for retrieving info about available times | Query | courseID |/2. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getTeeTimeBookings.sh |/2. |
+| Query | date |
