@@ -1,7 +1,7 @@
 |\4. *RESTful Web Services* |\2. *Parameters* |\2. *JSON examples* |
 | Nr. | HTTP method | URI | Explanation | Type | Name | Request | Response |
 | 1 | GET | http://www.golf.is/rest/golferSearch | Get member | Query | personalID | "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getMember.sh | |
-| rowspan=3 | | | | | Query | firstName | | |
+|\4. | Query | firstName | | |
 |\4. | Query | middleName | | |
 |\4. | Query | lastName | | |
 | 2 | GET | http://www.golf.is/rest/leaderboard | Get leaderboard of tournament | Query | tournamentID | "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getLeaderboard.sh | |
