@@ -1,6 +1,6 @@
 |\4. *RESTful Web Services* |\2. *Parameters* |\2. *JSON examples* |
 | Nr. | HTTP method | URI | Explanation | Type | Name | Request | Response |
-|/3. 1 |/3. GET |/3. http://www.golf.is/rest/golferSearch |/3. Get member | Query | personalID | "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getMember.sh | |
+|/4. 1 |/4. GET |/4. http://www.golf.is/rest/golferSearch |/4. Get member | Query | personalID | "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getMember.sh | |
 | Query | firstName | | |
 | Query | middleName | | |
 | Query | lastName | | |
