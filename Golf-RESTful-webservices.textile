@@ -32,5 +32,4 @@
 |/3. 8 |/3. GET |/3. http://www.golf.is/rest/tournamentList |/3. Method for retrieving info about all tournaments | Query | fromDate |/3. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getTournamentList.sh |/3. |
 | Query | toDate |
 | Query | clubID |
-|/2. 9 |/2. GET |/2. http://www.golf.is/rest/tournamentResult |/2. Method for retrieving info about results of tournament | Query | tournamentID |/2. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getTournamentResult.sh |/2. |
-| Query | roundNumber |
+| 9 | GET | http://www.golf.is/rest/tournamentTourList | Method for retrieving info about existing tournament tours | | | "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getTournamentTourList.sh | |
