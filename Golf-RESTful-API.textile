@@ -35,7 +35,7 @@
 | 9 | GET | http://www.golf.is/rest/tournamentTourList | Method for retrieving info about existing tournament tours | | | "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getTournamentTourList.sh | |
 | 10 | GET | http://www.golf.is/rest/areas | Method for retrieving info about areas | | | "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getAreas.sh | |
 | 11 | GET | http://www.golf.is/rest/areas | Method for retrieving info about specified area by id | Path | area | | |
-| 12 | GET | http://www.golf.is/api/clubs | Method for retrieving info about registered clubs. Every parameter is optional. They are used to filter clubs  | | | "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getClubs.sh | |
+| 12 | GET | http://www.golf.is/api/clubs | Method for retrieving info about registered clubs. Every parameter is optional. They are used to filter clubs  | Query | id |/4. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getClubs.sh |/4. |
 | 13 | GET | http://www.golf.is/api/clubs | Method for retrieving info about specified club by abbreviation | Path | abbreviation | "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getClubsByAbbreviation.sh | |
 |/4. 14 |/4. GET |/4. http://www.golf.is/rest/clubNews |/4. Method for retrieving articles/news about club | Path | club |/4. |/4. |
 | Query | count |
