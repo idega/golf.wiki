@@ -35,7 +35,7 @@
 | 9 | GET | http://www.golf.is/rest/tournamentTourList | Method for retrieving info about existing tournament tours | | | "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getTournamentTourList.sh | |
 | 10 | GET | http://www.golf.is/rest/areas | Method for retrieving info about areas | | | "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getAreas.sh | |
 | 11 | GET | http://www.golf.is/rest/areas | Method for retrieving info about specified area by id | Path | area | | |
-|/4. 12 |/4. GET |/4. http://www.golf.is/api/clubs |/4. Method for retrieving info about registered clubs. Every parameter is optional. They are used to filter clubs  | Query | id |/4. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getClubs.sh |/4. |
+|/4. 12 |/4. GET |/4. http://www.golf.is/api/clubs |/4. Method for retrieving info about registered clubs. Every parameter is optional. They are used to filter clubs  | Query | id |/4. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getLocalClubs.sh |/4. |
 | Query | name |
 | Query | abbreviation |
 | Query | personalID |
@@ -49,3 +49,8 @@
 | Query | count |
 | Query | locale |
 | Query | useCDATA |
+|/5. 16 |/5. GET |/5. http://www.golf.is/api/fields |/5. Method for retrieving info about registered fields. Every parameter is optional. They are used to filter fields  | Query | id |/5. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getLocalFields.sh |/5. |
+| Query | name |
+| Query | holes |
+| Query | unionID |
+| Query | personalID |
