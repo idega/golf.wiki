@@ -16,10 +16,9 @@
 | Form | club |
 | Form | handicap |
 | Form | gender |
-|/4. 5 |/4. GET |/4. http://www.golf.is/api/teeTimeGolfers |/4. Method for retrieving info about golfers registered to a tee time | Query | courseID |/4. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getTeeTimeGolfers.sh |/4. |
+|/3. 5 |/3. GET |/3. http://www.golf.is/api/teeTimeGolfers |/3. Method for retrieving info about golfers registered to a tee time | Query | courseID |/3. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getTeeTimeGolfers.sh |/3. |
 | Query | date |
 | Query | time |
-| Query | count |
 |/3. 6 |/3. GET |/3. http://www.golf.is/api/teeTimeInfo |/3. Method for retrieving info about golfer registered for specified day and his game partners | Query | courseID |/3. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getTeeTimeInfo.sh |/3. |
 | Query | date |
 | Query | personalID |
