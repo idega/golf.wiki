@@ -18,3 +18,7 @@
 |/3. 5 |/3. DELETE |/3. api/teeTimes/reservation |/3. Method for removing a tee time reservation | Query | courseId |/3. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/removeReservation.sh |/3. |
 | Query | date |
 | Query | groupNumber |
+|/4. 6 |/4. POST |/4. /api/teeTimes |/4. Method for creating new tee time | Query | courseID |/4. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/storeLocalTeeTime.sh |/4. |
+| Query | date |
+| Query | personalID |
+| Query | groupNumber |
