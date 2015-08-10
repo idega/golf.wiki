@@ -64,7 +64,7 @@
 |/3. 21 |/3. GET |/3. http://www.golf.is/api/tournamentResult |/3. Method for retrieving tournament results. | Query | tournamentID |/3. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getLocalTournamentResult.sh |/3. |
 | Query | roundNumber |
 | Query | personalId |
-|/4. 21 |/4. GET |/4. http://www.golf.is/api/tournament/results |/4. Method for retrieving tournament results. | Query | tourId |/4. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getLocalTournamentResults.sh |/4. |
+|/4. 22 |/4. GET |/4. http://www.golf.is/api/tournament/results |/4. Method for retrieving tournament results. | Query | tourId |/4. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getLocalTournamentResults.sh |/4. |
 | Query | roundNumber |
 | Query | type |
 | Query | maxResults |
