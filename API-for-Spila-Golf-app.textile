@@ -11,3 +11,10 @@
 | Query | personalID: member's personal ID who is a member of a club and field belongs to a club|
 |/2. 3 |/2. GET |/2. /api/teeTimeBooking |/2. Method for retrieving info about available times | Query | courseID |/2. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getTeeTimeBookings.sh |/2. |
 | Query | date |
+|/4. 4 |/4. POST |/4. http://www.golf.is/api/teeTimes/reservation |/4. Method for creating new tee time reservation | Query | courseId |/4. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/makeReservation.sh |/4. |
+| Query | date |
+| Query | personalId |
+| Query | groupNumber |
+|/3. 5 |/3. DELETE |/3. http://www.golf.is/api/teeTimes/reservation |/3. Method for removing a tee time reservation | Query | courseId |/3. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/removeReservation.sh |/3. |
+| Query | date |
+| Query | groupNumber |
