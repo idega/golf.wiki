@@ -1,2 +1,4 @@
 |\4. *RESTful Web Service* |\2. *Parameters* |\2. *JSON examples* |
 | Nr. | HTTP method | URI | Explanation | Type | Name | Request | Response |
+|/2. 1 |/2. GET |/2. http://www.golf.is/api/teeTimeBooking |/2. Method for retrieving info about available times | Query | courseID |/2. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getTeeTimeBookings.sh |/2. |
+| Query | date |
