@@ -3,7 +3,7 @@
 |/4. 1 |/4. GET |/4. /api/clubs |/4. Method for retrieving info about registered clubs. Every parameter is optional. They are used to filter clubs | Query | id |/4. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getLocalClubs.sh |/4. |
 | Query | name |
 | Query | abbreviation |
-| Query | personalID |
+| Query | personalID: member’s personal ID who is a member of a club |
 |/5. 2 |/5. GET |/5. /api/fields |/5. Method for retrieving info about registered fields. Every parameter is optional. They are used to filter fields | Query | id |/5. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getLocalFields.sh |/5. |
 | Query | name |
 | Query | holes |
