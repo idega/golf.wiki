@@ -21,42 +21,42 @@
 | Query | date |
 | Query | personalId |
 | Query | freeSlots |
-|/4. 7 |/4. POST |/4. http://www.golf.is/api/teeTimes |/4. Method for creating new tee time | Query | courseID |/4. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/storeLocalTeeTime.sh |/4. |
+|/4. 8 |/4. POST |/4. http://www.golf.is/api/teeTimes |/4. Method for creating new tee time | Query | courseID |/4. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/storeLocalTeeTime.sh |/4. |
 | Query | date |
 | Query | personalID |
 | Query | groupNumber |
-|/4. 7 |/4. DELETE |/4. http://www.golf.is/api/teeTimes |/4. Method for removing a tee time | Query | courseID |/4. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/removeLocalTeeTime.sh |/4. |
+|/4. 9 |/4. DELETE |/4. http://www.golf.is/api/teeTimes |/4. Method for removing a tee time | Query | courseID |/4. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/removeLocalTeeTime.sh |/4. |
 | Query | date |
 | Query | personalID |
 | Query | groupNumber |
-|/4. 7 |/4. POST |/4. http://www.golf.is/api/teeTimes/reservation |/4. Method for creating new tee time reservation | Query | courseId |/4. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/makeReservation.sh |/4. |
+|/4. 10 |/4. POST |/4. http://www.golf.is/api/teeTimes/reservation |/4. Method for creating new tee time reservation | Query | courseId |/4. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/makeReservation.sh |/4. |
 | Query | date |
 | Query | personalId |
 | Query | groupNumber |
-|/3. 7 |/3. DELETE |/3. http://www.golf.is/api/teeTimes/reservation |/3. Method for removing a tee time reservation | Query | courseId |/3. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/removeReservation.sh |/3. |
+|/3. 11 |/3. DELETE |/3. http://www.golf.is/api/teeTimes/reservation |/3. Method for removing a tee time reservation | Query | courseId |/3. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/removeReservation.sh |/3. |
 | Query | date |
 | Query | groupNumber |
-|/3. 8 |/3. GET |/3. http://www.golf.is/api/tournamentList |/3. Method for retrieving info about all tournaments | Query | fromDate |/3. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getTournamentList.sh |/3. |
+|/3. 12 |/3. GET |/3. http://www.golf.is/api/tournamentList |/3. Method for retrieving info about all tournaments | Query | fromDate |/3. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getTournamentList.sh |/3. |
 | Query | toDate |
 | Query | clubID |
-| 9 | GET | http://www.golf.is/api/tournamentTourList | Method for retrieving info about existing tournament tours | | | "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getTournamentTourList.sh | |
-| 10 | GET | http://www.golf.is/api/areas | Method for retrieving info about areas | | | "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getAreas.sh | |
-| 11 | GET | http://www.golf.is/api/areas | Method for retrieving info about specified area by id | Path | area | | |
-|/4. 12 |/4. GET |/4. http://www.golf.is/api/clubs |/4. Method for retrieving info about registered clubs. Every parameter is optional. They are used to filter clubs  | Query | id |/4. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getLocalClubs.sh |/4. |
+| 13 | GET | http://www.golf.is/api/tournamentTourList | Method for retrieving info about existing tournament tours | | | "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getTournamentTourList.sh | |
+| 14 | GET | http://www.golf.is/api/areas | Method for retrieving info about areas | | | "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getAreas.sh | |
+| 15 | GET | http://www.golf.is/api/areas | Method for retrieving info about specified area by id | Path | area | | |
+|/4. 16 |/4. GET |/4. http://www.golf.is/api/clubs |/4. Method for retrieving info about registered clubs. Every parameter is optional. They are used to filter clubs  | Query | id |/4. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getLocalClubs.sh |/4. |
 | Query | name |
 | Query | abbreviation |
 | Query | personalID |
-| 13 | GET | http://www.golf.is/api/clubs | Method for retrieving info about specified club by abbreviation | Path | abbreviation | "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getClubsByAbbreviation.sh | |
-|/4. 14 |/4. GET |/4. http://www.golf.is/api/clubNews |/4. Method for retrieving articles/news about club | Path | club |/4. |/4. |
+| 17 | GET | http://www.golf.is/api/clubs | Method for retrieving info about specified club by abbreviation | Path | abbreviation | "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getClubsByAbbreviation.sh | |
+|/4. 18 |/4. GET |/4. http://www.golf.is/api/clubNews |/4. Method for retrieving articles/news about club | Path | club |/4. |/4. |
 | Query | count |
 | Query | locale |
 | Query | useCDATA |
-|/5. 15 |/5. GET |/5. http://www.golf.is/api/clubNews |/5. Method for retrieving articles/news about club | Path | club |/5. |/5. |
+|/5. 19 |/5. GET |/5. http://www.golf.is/api/clubNews |/5. Method for retrieving articles/news about club | Path | club |/5. |/5. |
 | Path | category |
 | Query | count |
 | Query | locale |
 | Query | useCDATA |
-|/5. 16 |/5. GET |/5. http://www.golf.is/api/fields |/5. Method for retrieving info about registered fields. Every parameter is optional. They are used to filter fields  | Query | id |/5. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getLocalFields.sh |/5. |
+|/5. 20 |/5. GET |/5. http://www.golf.is/api/fields |/5. Method for retrieving info about registered fields. Every parameter is optional. They are used to filter fields  | Query | id |/5. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getLocalFields.sh |/5. |
 | Query | name |
 | Query | holes |
 | Query | unionID |
