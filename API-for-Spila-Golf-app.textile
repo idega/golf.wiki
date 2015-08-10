@@ -1,10 +1,13 @@
 |\4. *RESTful Web Service* |\2. *Parameters* |\2. *JSON examples* |
 | Nr. | HTTP method | URI (test server: http://test.golf.idega.is Prod. server: https://www.golf.is) | Explanation | Type | Name | Request | Response |
-
+|/4. 1 |/4. GET |/4. /api/clubs |/4. Method for retrieving info about registered clubs. Every parameter is optional. They are used to filter clubs | Query | id |/4. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getLocalClubs.sh |/4. |
+| Query | name |
+| Query | abbreviation |
+| Query | personalID |
 |/5. 2 |/5. GET |/5. /api/fields |/5. Method for retrieving info about registered fields. Every parameter is optional. They are used to filter fields | Query | id |/5. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getLocalFields.sh |/5. |
 | Query | name |
 | Query | holes |
 | Query | unionID |
-| Query | personalID - member's personal ID who is a member of a club and field belongs to a club|
+| Query | personalID: member's personal ID who is a member of a club and field belongs to a club|
 |/2. 3 |/2. GET |/2. /api/teeTimeBooking |/2. Method for retrieving info about available times | Query | courseID |/2. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getTeeTimeBookings.sh |/2. |
 | Query | date |
