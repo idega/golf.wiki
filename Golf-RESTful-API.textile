@@ -24,10 +24,14 @@
 | Query | date |
 | Query | clubID |
 | Query | personalID |
-|/4. 7 |/4. GET |/4. http://www.golf.is/api/teeTimes |/4. Method for retrieving info about all tee times for given date | Query | courseID |/4. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getTeeTimes.sh |/4. |
+|/4. 7 |/4. GET |/4. http://www.golf.is/api/teeTimes |/4. Method for retrieving info about all tee times for given date | Query | courseID |/4. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getLocalTeeTimes.sh |/4. |
 | Query | date |
 | Query | personalId |
 | Query | freeSlots |
+|/4. 7 |/4. POST |/4. http://www.golf.is/api/teeTimes |/4. Method for creating new tee time | Query | courseID |/4. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/storeLocalTeeTime.sh |/4. |
+| Query | date |
+| Query | personalID |
+| Query | groupNumber |
 |/3. 8 |/3. GET |/3. http://www.golf.is/api/tournamentList |/3. Method for retrieving info about all tournaments | Query | fromDate |/3. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getTournamentList.sh |/3. |
 | Query | toDate |
 | Query | clubID |
