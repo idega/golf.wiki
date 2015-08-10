@@ -32,6 +32,10 @@
 | Query | date |
 | Query | personalID |
 | Query | groupNumber |
+|/4. 7 |/4. DELETE |/4. http://www.golf.is/api/teeTimes |/4. Method for removing a tee time | Query | courseID |/4. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/removeLocalTeeTime.sh |/4. |
+| Query | date |
+| Query | personalID |
+| Query | groupNumber |
 |/3. 8 |/3. GET |/3. http://www.golf.is/api/tournamentList |/3. Method for retrieving info about all tournaments | Query | fromDate |/3. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getTournamentList.sh |/3. |
 | Query | toDate |
 | Query | clubID |
