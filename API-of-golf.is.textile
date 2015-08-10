@@ -7,10 +7,10 @@
 | 2 | GET | http://www.golf.is/api/leaderboard | Get leaderboard of tournament | Query | tournamentID | "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getLeaderboard.sh | |
 |/2. 3 |/2. GET |/2. http://www.golf.is/api/teeTimeBooking |/2. Method for retrieving info about available times | Query | courseID |/2. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getTeeTimeBookings.sh |/2. |
 | Query | date |
-|/4. 4 |/4. POST |/4. http://www.golf.is/api/teeTimeBooking |/4. Method for registering to a tee time | Form | courseID |/4. |/4. |
-| Form | groupNumber |
-| Form | date |
-| Form | personalID |
+|/4. 4 |/4. POST |/4. http://www.golf.is/api/teeTimeBooking |/4. Method for registering to a tee time | Query | courseID |/4. |/4. |
+| Query | groupNumber |
+| Query | date |
+| Query | personalID |
 |/3. 5 |/3. GET |/3. http://www.golf.is/api/teeTimeGolfers |/3. Method for retrieving info about golfers registered to a tee time | Query | courseID |/3. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getTeeTimeGolfers.sh |/3. |
 | Query | date |
 | Query | time |
