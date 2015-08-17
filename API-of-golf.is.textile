@@ -21,10 +21,7 @@
 | Query | date |
 | Query | personalId |
 | Query | freeSlots |
-|/4. 8 |/4. POST |/4. http://www.golf.is/api/teeTimes |/4. Method for creating new tee time | Query | courseID |/4. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/storeLocalTeeTime.sh |/4. |
-| Query | date |
-| Query | personalID |
-| Query | groupNumber |
+| 8 | POST | http://www.golf.is/api/teeTimes | Method for creating new tee time | Query | reservationKey | "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/storeLocalTeeTime.sh | |
 |/4. 9 |/4. DELETE |/4. http://www.golf.is/api/teeTimes |/4. Method for removing a tee time | Query | courseID |/4. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/removeLocalTeeTime.sh |/4. |
 | Query | date |
 | Query | personalID |
