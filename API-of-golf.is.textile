@@ -62,6 +62,6 @@
 | Query | roundNumber |
 | Query | type |
 | Query | maxResults |
-|/3. 23 |/3. GET |/3. http://www.golf.is/api/tournamentTeeTimes |/3. Method for retrieving tournament tee times. | Query | tournamentID |/3. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getLocalTournamentTeeTimes.sh |/3. |
+|/3. 23 |/3. GET |/3. http://www.golf.is/api/tournamentTeeTimes |/3. Method for retrieving tournament tee times. | Query | tournamentID |/3. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getTournamentTeeTimes.sh |/3. |
 | Query | roundNumber |
 | Query | personalId |
