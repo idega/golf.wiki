@@ -1,10 +1,10 @@
 |\4. *RESTful Web Service* |\2. *Parameters* |\2. *JSON examples* |
 | Nr. | HTTP method | URI (test server: http://test.golf.idega.is Prod. server: https://www.golf.is) | Explanation | Type | Name | Request | Response |
-|/4. 1 |/4. GET |/4. /api/clubs |/4. Method for retrieving info about registered clubs. Every parameter is optional. They are used to filter clubs | Query | id |/4. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getLocalClubs.sh |/4. |
+|/4. 1 |/4. GET |/4. /api/clubs |/4. Method for retrieving info about registered clubs. Every parameter is optional. They are used to filter clubs | Query | id |/4. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getClubs.sh |/4. |
 | Query | name |
 | Query | abbreviation |
 | Query | personalID: member’s personal ID who is a member of a club |
-|/5. 2 |/5. GET |/5. /api/fields |/5. Method for retrieving info about registered fields. Every parameter is optional. They are used to filter fields | Query | id |/5. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getLocalFields.sh |/5. |
+|/5. 2 |/5. GET |/5. /api/fields |/5. Method for retrieving info about registered fields. Every parameter is optional. They are used to filter fields | Query | id |/5. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getFields.sh |/5. |
 | Query | name |
 | Query | holes |
 | Query | unionID |
@@ -15,4 +15,4 @@
 |/3. 5 |/3. DELETE |/3. api/teeTimes/reservation |/3. Method for removing a tee time reservation | Query | courseId |/3. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/removeReservation.sh |/3. |
 | Query | date |
 | Query | groupNumber |
-| 6 | POST | /api/teeTimes | Method for creating new tee time | Query | reservationKey | "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/storeLocalTeeTime.sh | |
+| 6 | POST | /api/teeTimes | Method for creating new tee time | Query | reservationKey | "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/storeTeeTime.sh | |
