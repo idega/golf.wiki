@@ -40,7 +40,7 @@
 | Query | name |
 | Query | abbreviation |
 | Query | personalID |
-| 17 | GET | http://www.golf.is/api/clubs/{abbreviation} | Method for retrieving info about specified club by abbreviation | Path | abbreviation | "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getClubsByAbbreviation.sh | |
+| 17 | GET | http://www.golf.is/api/clubs/{abbreviation} | Method for retrieving info about specified club by abbreviation | Path | abbreviation | "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getClubsByAbbreviation.sh | "XML":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/responses/clubs.xml, "JSON":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/responses/clubs.json |
 |/4. 18 |/4. GET |/4. http://www.golf.is/api/clubNews/{club} |/4. Method for retrieving articles/news about club | Path | club |/4. |/4. |
 | Query | count |
 | Query | locale |
