@@ -35,7 +35,7 @@
 "JSON":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/responses/tournamentTourList.json |
 | 14 | GET | http://www.golf.is/api/areas | Method for retrieving info about areas | | | "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getAreas.sh | "XML":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/responses/areas.xml,
 "JSON":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/responses/areas.json |
-| 15 | GET | http://www.golf.is/api/areas/{area} | Method for retrieving info about specified area by id | Path | area | | "XML":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/responses/area.xml |
+| 15 | GET | http://www.golf.is/api/areas/{area} | Method for retrieving info about specified area by id | Path | area | "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getAreas.sh | "XML":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/responses/area.xml, "JSON":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/responses/area.json |
 |/4. 16 |/4. GET |/4. http://www.golf.is/api/clubs |/4. Method for retrieving info about registered clubs. Every parameter is optional. They are used to filter clubs  | Query | id |/4. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getClubs.sh |/4. "XML":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/responses/clubs.xml, "JSON":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/responses/clubs.json |
 | Query | name |
 | Query | abbreviation |
