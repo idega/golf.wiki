@@ -4,7 +4,7 @@
 | Query | firstName |
 | Query | middleName |
 | Query | lastName |
-| 2 | GET | http://www.golf.is/api/leaderboard | Get leaderboard of tournament | Query | tournamentID | "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getLeaderboard.sh | |
+| 2 | GET | http://www.golf.is/api/leaderboard | Get leaderboard of tournament | Query | tournamentID | "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getLeaderboard.sh | "XML":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/responses/leaderboard.xml , "JSON":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/responses/leaderboard.json |
 |/2. 3 |/2. GET |/2. http://www.golf.is/api/teeTimeBooking |/2. Method for retrieving info about available times | Query | courseID |/2. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getTeeTimeBookings.sh |/2. |
 | Query | date |
 |/4. 4 |/4. POST |/4. http://www.golf.is/api/teeTimeBooking |/4. Method for registering to a tee time | Query | courseID |/4. |/4. |
