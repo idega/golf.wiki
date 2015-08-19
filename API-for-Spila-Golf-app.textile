@@ -1,6 +1,6 @@
 |\4. *RESTful Web Service* |\2. *Parameters* |\2. *JSON examples* |
 | Nr. | HTTP method | URI (test server: http://test.golf.idega.is Prod. server: https://www.golf.is) | Explanation | Type | Name | Request | Response |
-|/4. 1 |/4. GET |/4. /api/clubs |/4. Method for retrieving info about registered clubs. Every parameter is optional. They are used to filter clubs | Query | id |/4. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getClubs.sh |/4. "XML":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/responses/clubs.xml,"JSON":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/responses/clubs.json |
+|/4. 1 |/4. GET |/4. /api/clubs |/4. Method for retrieving info about registered clubs. Every parameter is optional. They are used to filter clubs | Query | id |/4. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getClubs.sh |/4. "XML":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/responses/clubs.xml, "JSON":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/responses/clubs.json |
 | Query | name |
 | Query | abbreviation |
 | Query | personalID: member’s personal ID who is a member of a club |
