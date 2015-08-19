@@ -5,16 +5,16 @@
 | Query | middleName |
 | Query | lastName |
 | 2 | GET | http://www.golf.is/api/leaderboard | Get leaderboard of tournament | Query | tournamentID | "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getLeaderboard.sh | "XML":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/responses/leaderboard.xml, "JSON":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/responses/leaderboard.json |
-|/2. 3 |/2. GET |/2. http://www.golf.is/api/teeTimeBooking |/2. Method for retrieving info about available times | Query | courseID |/2. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getTeeTimeBookings.sh |/2. |
+|/2. 3 |/2. GET |/2. http://www.golf.is/api/teeTimeBooking |/2. Method for retrieving info about available times | Query | courseID |/2. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getTeeTimeBookings.sh |/2. "XML":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/responses/freeTeeTimes.xml, "JSON":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/responses/freeTeeTimes.json |
 | Query | date |
 |/4. 4 |/4. POST |/4. http://www.golf.is/api/teeTimeBooking |/4. Method for registering to a tee time | Query | courseID |/4. |/4. |
 | Query | groupNumber |
 | Query | date |
 | Query | personalID |
-|/3. 5 |/3. GET |/3. http://www.golf.is/api/teeTimeGolfers |/3. Method for retrieving info about golfers registered to a tee time | Query | courseID |/3. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getTeeTimeGolfers.sh |/3. |
+|/3. 5 |/3. GET |/3. http://www.golf.is/api/teeTimeGolfers |/3. Method for retrieving info about golfers registered to a tee time | Query | courseID |/3. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getTeeTimeGolfers.sh |/3. "XML":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/responses/teeTimeGolfers.xml, "JSON":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/responses/teeTimeGolfers.json |
 | Query | date |
 | Query | time |
-|/3. 6 |/3. GET |/3. http://www.golf.is/api/teeTimeInfo |/3. Method for retrieving info about golfer registered for specified day and his game partners | Query | courseID |/3. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getTeeTimeInfo.sh |/3. |
+|/3. 6 |/3. GET |/3. http://www.golf.is/api/teeTimeInfo |/3. Method for retrieving info about golfer registered for specified day and his game partners | Query | courseID |/3. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getTeeTimeInfo.sh |/3. "XML":https://github.com/idega/idega-scripts/blob/master/curl/golf.is/responses/teeTimeInfo.xml, "JSON":https://github.com/idega/idega-scripts/blob/master/curl/golf.is/responses/teeTimeInfo.json |
 | Query | date |
 | Query | personalID |
 |/4. 7 |/4. GET |/4. http://www.golf.is/api/teeTimes |/4. Method for retrieving info about all tee times for given date | Query | courseID |/4. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getTeeTimes.sh |/4. |
