@@ -36,7 +36,7 @@
 | 14 | GET | http://www.golf.is/api/areas | Method for retrieving info about areas | | | "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getAreas.sh | "XML":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/responses/areas.xml,
 "JSON":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/responses/areas.json |
 | 15 | GET | http://www.golf.is/api/areas/{area} | Method for retrieving info about specified area by id | Path | area | | "XML":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/responses/area.xml |
-|/4. 16 |/4. GET |/4. http://www.golf.is/api/clubs |/4. Method for retrieving info about registered clubs. Every parameter is optional. They are used to filter clubs  | Query | id |/4. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getClubs.sh |/4. |
+|/4. 16 |/4. GET |/4. http://www.golf.is/api/clubs |/4. Method for retrieving info about registered clubs. Every parameter is optional. They are used to filter clubs  | Query | id |/4. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getClubs.sh |/4. "XML":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/responses/clubs.xml, "JSON":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/responses/clubs.json |
 | Query | name |
 | Query | abbreviation |
 | Query | personalID |
@@ -50,18 +50,21 @@
 | Query | count |
 | Query | locale |
 | Query | useCDATA |
-|/5. 20 |/5. GET |/5. http://www.golf.is/api/fields |/5. Method for retrieving info about registered fields. Every parameter is optional. They are used to filter fields  | Query | id |/5. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getFields.sh |/5. |
+|/5. 20 |/5. GET |/5. http://www.golf.is/api/fields |/5. Method for retrieving info about registered fields. Every parameter is optional. They are used to filter fields  | Query | id |/5. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getFields.sh |/5. "XML":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/responses/fields.xml,
+"JSON":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/responses/fields.json |
 | Query | name |
 | Query | holes |
 | Query | unionID |
 | Query | personalID |
-|/3. 21 |/3. GET |/3. http://www.golf.is/api/tournamentResult |/3. Method for retrieving tournament results. | Query | tournamentID |/3. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getTournamentResult.sh |/3. |
+|/3. 21 |/3. GET |/3. http://www.golf.is/api/tournamentResult |/3. Method for retrieving tournament results. | Query | tournamentID |/3. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getTournamentResult.sh |/3. "XML":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/responses/tournamentResult.xml,
+"JSON":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/responses/tournamentResult.json |
 | Query | roundNumber |
 | Query | personalId |
-|/4. 22 |/4. GET |/4. http://www.golf.is/api/tournament/results |/4. Method for retrieving tournament results. | Query | tourId |/4. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getTournamentResults.sh |/4. |
+|/4. 22 |/4. GET |/4. http://www.golf.is/api/tournament/results |/4. Method for retrieving tournament results. | Query | tourId |/4. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getTournamentResults.sh |/4. "JSON":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/responses/tournamentResults.json |
 | Query | roundNumber |
 | Query | type |
 | Query | maxResults |
-|/3. 23 |/3. GET |/3. http://www.golf.is/api/tournamentTeeTimes |/3. Method for retrieving tournament tee times. | Query | tournamentID |/3. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getTournamentTeeTimes.sh |/3. |
+|/3. 23 |/3. GET |/3. http://www.golf.is/api/tournamentTeeTimes |/3. Method for retrieving tournament tee times. | Query | tournamentID |/3. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getTournamentTeeTimes.sh |/3. "XML":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/responses/tournamentTeeTimes.xml,
+"JSON":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/responses/tournamentTeeTimes.json |
 | Query | roundNumber |
 | Query | personalId |
