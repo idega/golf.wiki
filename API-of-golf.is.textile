@@ -27,7 +27,7 @@
 | Query | personalID |
 | Query | groupNumber |
 | 10 | POST | http://www.golf.is/api/teeTimes/reservation | Method for creating new tee time reservation | Data | "reservation":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/resources/reservation.json | "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/makeReservation.sh | UUID |
-| 11 | DELETE | http://www.golf.is/api/teeTimes/reservation |/3. Method for removing a tee time reservation | Query | reservationKey | "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/removeReservation.sh | |
+| 11 | DELETE | http://www.golf.is/api/teeTimes/reservation | Method for removing a tee time reservation | Query | reservationKey | "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/removeReservation.sh | |
 |/3. 12 |/3. GET |/3. http://www.golf.is/api/tournamentList |/3. Method for retrieving info about all tournaments | Query | fromDate |/3. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getTournamentList.sh |/3. XML":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/responses/tournamentList.xml, "JSON":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/responses/tournamentList.json |
 | Query | toDate |
 | Query | clubID |
