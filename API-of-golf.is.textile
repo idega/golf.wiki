@@ -28,14 +28,14 @@
 | Query | groupNumber |
 | 10 | POST | http://www.golf.is/api/teeTimes/reservation | Method for creating new tee time reservation | Data | "reservation":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/resources/reservation.json | "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/makeReservation.sh | UUID |
 | 11 | DELETE | http://www.golf.is/api/teeTimes/reservation | Method for removing a tee time reservation | Query | reservationKey | "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/removeReservation.sh | |
-|/3. 12 |/3. GET |/3. http://www.golf.is/api/tournamentList |/3. Method for retrieving info about all tournaments | Query | fromDate |/3. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getTournamentList.sh |/3. XML":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/responses/tournamentList.xml, "JSON":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/responses/tournamentList.json |
+|/3. 12 |/3. GET |/3. http://www.golf.is/api/tournamentList |/3. Method for retrieving info about all tournaments | Query | fromDate |/3. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getTournamentList.sh |/3. "XML":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/responses/tournamentList.xml, "JSON":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/responses/tournamentList.json |
 | Query | toDate |
 | Query | clubID |
 | 13 | GET | http://www.golf.is/api/tournamentTourList | Method for retrieving info about existing tournament tours | | | "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getTournamentTourList.sh | "XML":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/responses/tournamentTourList.xml,
 "JSON":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/responses/tournamentTourList.json |
-| 14 | GET | http://www.golf.is/api/areas | Method for retrieving info about areas | | "XML":https://github.com/idega/idega-scripts/blob/master/curl/golf.is/responses/areas.xml,
-"JSON":https://github.com/idega/idega-scripts/blob/master/curl/golf.is/responses/areas.json | "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getAreas.sh | |
-| 15 | GET | http://www.golf.is/api/areas/{area} | Method for retrieving info about specified area by id | Path | area | | |
+| 14 | GET | http://www.golf.is/api/areas | Method for retrieving info about areas | | | "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getAreas.sh | "XML":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/responses/areas.xml,
+"JSON":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/responses/areas.json |
+| 15 | GET | http://www.golf.is/api/areas/{area} | Method for retrieving info about specified area by id | Path | area | | "XML":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/responses/area.xml |
 |/4. 16 |/4. GET |/4. http://www.golf.is/api/clubs |/4. Method for retrieving info about registered clubs. Every parameter is optional. They are used to filter clubs  | Query | id |/4. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getClubs.sh |/4. |
 | Query | name |
 | Query | abbreviation |
