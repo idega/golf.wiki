@@ -85,3 +85,7 @@
 | Query | personalID |
 
 | GET | http://mitt.golf.is/api/fields/available | Method for getting fields available for member |  |  | "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getLocalAvailablePlayerFields.sh | "JSON":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/responses/availableFields.json |
+
+| GET | http://mitt.golf.is/api/fields/favorite | Method for getting favourite field of member |  |  | "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getLocalFavoriteFields.sh | "JSON":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/responses/favoriteFields.json |
+| PUT | http://mitt.golf.is/api/fields/favorite | Method for storing favourite field of member | Header | FieldId | "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/storeLocalFavoriteField.sh | |
+| DELETE | http://mitt.golf.is/api/fields/favorite | Method for removing favourite field of member | Header | FieldId | "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/removeLocalFavoriteField.sh | |
