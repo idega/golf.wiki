@@ -63,7 +63,7 @@
 | Query | personalId |
 | Query | freeSlots |
 | XX | POST | http://mitt.golf.is/api/teeTimes | Method for creating new tee time | Query | reservationKey | "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/storeTeeTime.sh | |
-|/4. XX |/4. DELETE |/4. http://www.golf.is/api/teeTimes |/4. Method for removing a tee time | Query | courseID |/4. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/removeTeeTime.sh |/4. |
+|/4. XX |/4. DELETE |/4. http://mitt.golf.is/api/teeTimes |/4. Method for removing a tee time | Query | courseID |/4. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/removeTeeTime.sh |/4. |
 | Query | date |
 | Query | personalID |
 | Query | groupNumber |
