@@ -68,3 +68,5 @@
 "JSON":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/responses/tournamentTeeTimes.json |
 | Query | roundNumber |
 | Query | personalId |
+
+| XX | DELETE | http://mitt.golf.is/api/teetime/group | Method for removing a tee time group | Header | GroupId | "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/removeLocalTeeTimeGroup.sh | 
