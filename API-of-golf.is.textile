@@ -73,5 +73,5 @@
 
 |/2. GET |/2. http://mitt.golf.is/api/teetime/group |/2. Method for getting a tee time groups | Header | IsOwner |/2. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getLocalTeeTimeGroups.sh |/2. "JSON":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/responses/teeTimeGroups.json |
 | Header | IsMember |
-| PUT | http://mitt.golf.is/api/teetime/group | Method for creating/updating a tee time group | Header | GroupName | "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/storeLocalTeeTimeGroup.sh |
-| DELETE | http://mitt.golf.is/api/teetime/group | Method for removing a tee time group | Header | GroupId | "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/removeLocalTeeTimeGroup.sh |
+| PUT | http://mitt.golf.is/api/teetime/group | Method for creating/updating a tee time group | Header | GroupName | "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/storeLocalTeeTimeGroup.sh | |
+| DELETE | http://mitt.golf.is/api/teetime/group | Method for removing a tee time group | Header | GroupId | "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/removeLocalTeeTimeGroup.sh | |
