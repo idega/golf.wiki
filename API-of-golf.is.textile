@@ -52,7 +52,7 @@
 | Query | roundNumber |
 | Query | personalId |
 
-|\3. *RESTful Web Services* |\2. *Parameters* | Curl |\2. *JSON examples* |
+|\3. *RESTful Web Services* |\2. *Parameters* | *Curl* |\2. *JSON examples* |
 | HTTP method | URI | Explanation | Type | Name | Request | Response |
 |/4. GET |/4. http://mitt.golf.is/api/teeTimes |/4. Method for retrieving info about all tee times for given date | Query | courseID |/4. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getTeeTimes.sh |/4. "XML":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/responses/nonFreeTeeTimes.xml, "JSON":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/responses/nonFreeTeeTimes.json |
 | Query | date |
@@ -64,19 +64,19 @@
 | Query | personalID |
 | Query | groupNumber |
 
-|\3. *RESTful Web Services* |\2. *Parameters* | Curl |\2. *JSON examples* |
+|\3. *RESTful Web Services* |\2. *Parameters* | *Curl* |\2. *JSON examples* |
 | HTTP method | URI | Explanation | Type | Name | Request | Response |
 | POST | http://mitt.golf.is/api/teeTimes/reservation | Method for creating new tee time reservation | Data | "reservation":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/resources/reservation.json | "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/makeReservation.sh | UUID |
 | DELETE | http://mitt.golf.is/api/teeTimes/reservation | Method for removing a tee time reservation | Query | reservationKey | "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/removeReservation.sh | |
 
-|\3. *RESTful Web Services* |\2. *Parameters* | Curl |\2. *JSON examples* |
+|\3. *RESTful Web Services* |\2. *Parameters* | *Curl* |\2. *JSON examples* |
 | HTTP method | URI | Explanation | Type | Name | Request | Response |
 |/2. GET |/2. http://mitt.golf.is/api/teetime/group |/2. Method for getting a tee time groups | Header | IsOwner |/2. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getLocalTeeTimeGroups.sh |/2. "JSON":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/responses/teeTimeGroups.json |
 | Header | IsMember |
 | PUT | http://mitt.golf.is/api/teetime/group | Method for creating/updating a tee time group | Header | GroupName | "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/storeLocalTeeTimeGroup.sh | |
 | DELETE | http://mitt.golf.is/api/teetime/group | Method for removing a tee time group | Header | GroupId | "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/removeLocalTeeTimeGroup.sh | |
 
-|\3. *RESTful Web Services* |\2. *Parameters* | Curl |\2. *JSON examples* |
+|\3. *RESTful Web Services* |\2. *Parameters* | *Curl* |\2. *JSON examples* |
 | HTTP method | URI | Explanation | Type | Name | Request | Response |
 | GET | http://mitt.golf.is/api/teetime/group/players | Method for getting a tee time group players | Header | GroupId | "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getLocalTeeTimeGroupPlayers.sh | "JSON":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/responses/teeTimeGroupPlayers.json |
 |/2. POST |/2. http://mitt.golf.is/api/teetime/group/players |/2. Method for adding player to a tee time group | Header | GroupId |/2. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/storeLocalTeeTimeGroupPlayer.sh |/2. |
@@ -84,7 +84,7 @@
 |/2. DELETE |/2. http://mitt.golf.is/api/teetime/group/players |/2. Method for removing player from a tee time group | Header | GroupId |/2. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/removeLocalTeeTimeGroupPlayer.sh |/2. |
 | Header | PersonalId |
 
-|\3. *RESTful Web Services* |\2. *Parameters* | Curl |\2. *JSON examples* |
+|\3. *RESTful Web Services* |\2. *Parameters* | *Curl* |\2. *JSON examples* |
 | HTTP method | URI | Explanation | Type | Name | Request | Response |
 |/5. GET |/5. http://mitt.golf.is/api/fields |/5. Method for retrieving info about registered fields. Every parameter is optional. They are used to filter fields  | Query | id |/5. "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getFields.sh |/5. "XML":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/responses/fields.xml,
 "JSON":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/responses/fields.json |
@@ -93,11 +93,11 @@
 | Query | unionID |
 | Query | personalID |
 
-|\3. *RESTful Web Services* |\2. *Parameters* | Curl |\2. *JSON examples* |
+|\3. *RESTful Web Services* |\2. *Parameters* | *Curl* |\2. *JSON examples* |
 | HTTP method | URI | Explanation | Type | Name | Request | Response |
 | GET | http://mitt.golf.is/api/fields/available | Method for getting fields available for member |  |  | "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getLocalAvailablePlayerFields.sh | "JSON":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/responses/availableFields.json |
 
-|\3. *RESTful Web Services* |\2. *Parameters* | Curl |\2. *JSON examples* |
+|\3. *RESTful Web Services* |\2. *Parameters* | *Curl* |\2. *JSON examples* |
 | HTTP method | URI | Explanation | Type | Name | Request | Response |
 | GET | http://mitt.golf.is/api/fields/favorite | Method for getting favourite field of member |  |  | "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/getLocalFavoriteFields.sh | "JSON":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/responses/favoriteFields.json |
 | PUT | http://mitt.golf.is/api/fields/favorite | Method for storing favourite field of member | Header | FieldId | "Curl":https://raw.githubusercontent.com/idega/idega-scripts/master/curl/golf.is/storeLocalFavoriteField.sh | |
