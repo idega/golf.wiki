@@ -1,1 +1,1 @@
-#Welcome to the golf.is wiki!
+#Welcome to the mitt.golf.is wiki!
